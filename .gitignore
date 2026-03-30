@@ -1,0 +1,8 @@
+state/
+metrics.jsonl
+recovery-log.md
+alert.log
+think.log
+digest.log
+*.json
+!package.json
